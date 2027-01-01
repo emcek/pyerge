@@ -72,7 +72,7 @@ test = [
     'pytest-codspeed==5.1.0',
     'pytest-cov==7.1.0',
     'pytest-randomly==5.1.0',
-    'ruff==0.17.6',
+    'ruff==0.17.8',
 ]
 
 [tool.setuptools.dynamic]
